@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>myntra</title>
+  <link rel="stylesheet" href="myntra.css/myntra.css">
+</head>
+<body>
+  <button class="add-button" onclick="
+    cartQuantity++;
+    document.querySelector('#cart-summery').
+    innerText = 'Your Bag has '+cartQuantity + ' items';
+    ">Add to Bag</button>
+  <button class="wish-button" onclick="
+  cartQuantity--;
+  document.querySelector('#cart-summery').
+  innerText = 'Your Bag has '+cartQuantity + ' items';">Move to wishlist</button>
+  <button class="sale-button" onclick="
+  cartQuantity += 2;
+  document.querySelector('#cart-summery').
+  innerText = 'Your Bag has '+cartQuantity + ' items';">Add 1+1 sale item</button>
+  <!-- <h1>Your bag has 0 items</h1>
+  <p>now to change the number of items in the bag we'll use js</p> -->
+
+  <h1 id="cart-summery"></h1>
+  <script>
+    let cartQuantity = 0;
+    document.querySelector('#cart-summery').
+    innerText = 'Your Bag has '+cartQuantity + ' items';
+    // innerText = 'Your Bag has ${cartQuantity} items';
+
+  </script>
+</body>
+</html>

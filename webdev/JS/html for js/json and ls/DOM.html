@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DATE & DOM</title>
+</head>
+<body>
+  <p>
+    <pre>
+      newDate() -> creates a new Date obj with the current date smf <time datetime=""></time>
+      KEY METHORDS
+        . getTime(): milliseconds since Epoch.
+        . getFullYear(): 4-digit getFullYear
+        . getDay(): Day of the week
+        . getMonth(): Month of the year
+        . getMinutes(): current minute
+        . getHours(): Current hour
+        
+        //can be used in console
+      DOM AND ITS ELEMENTS PROPERTIES
+        .document.location- browser location
+        .document.title- browser title
+        .document.href- browser href
+        .document.domain- local server of the browser
+        .document.innerHTML- html of the page
+        .document.innerText- text in the html
+        .document.classList- classes of the element..... given ex...
+          { document.querySelector('.my-button').classList }
+            <button class="my-button">random</button>
+  <!-- in console write [ document.querySelector('.my-button').classList ] -->
+    </pre>
+  </p>
+  <pre>
+    DOM AND ITS ELEMENTS METHORDS
+    . document.querySelector() - returns the first element that matches the specified selector.
+    . document.querySelectorAll() - returns all elements that match the specified selector.
+    . document.createElement() - creates a new element.
+    . document.createTextNode() - creates a new text node.
+    . document.getElementById() - returns the element that has the ID attribute with the specified value.
+    . document.classList:add(), remove() - adds or removes classes from an element.
+    . document.appendChild() - adds a child node to the end of the list of child nodes of a specified parent node.
+    . document.removeChild() - removes a child node from the end of the list of child nodes of a specified parent node.
+    .document.replaceChild() - replaces the child node at the specified index in a node's list of child nodes with the specified node
+  </pre>
+
+  <div class="my-div">this is the div </div>
+  <script>
+  // FOR DATE
+    let myDate = new Date();
+    console.log(myDate);
+    console.log(myDate.getTime());
+    console.log(myDate.getFullYear());
+    console.log(myDate.getDay());
+    console.log(myDate.getMilliseconds());
+    
+    // FOR DOM
+    let button = document.createElement('button');
+    button.innerText ='click me'
+    document.querySelector('.my-div').appendChild(button);
+  </script>
+</body>
+</html>

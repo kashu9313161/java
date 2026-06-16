@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K Music web</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>KMusic</h1>
+      <input type="text" id="search" placeholder="Search...">
+      <button id="search-btn">Search</button>
+    </nav>
+  </header>
+  <main>
+    <div id="home" class="tab active">Welcome to K Music!</div>
+    <div id="library" class="tab">Your Library</div>
+    <div id="player" class="tab">Music Player</div>
+    <div id="settings" class="tab">Settings</div>
+  </main>
+  <footer>
+    <button onclick="switchTab('home')">Home</button>
+    <button onclick="switchTab('library')">Library</button>
+    <button onclick="switchTab('player')">Player</button>
+    <button onclick="switchTab('settings')">Settings</button>
+  </footer>
+  <scrip src="app.js">
+  function switchTab(tabName) {
+  document.querySelectorAll('.tab').forEach(tab => tab.classList.remove('active'));
+  document.getElementById(tabName).classList.add('active');
+}
+  </scrip>
+</body>
+</html>
+<style>
+  body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background: #25b561;
+  color: white;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+main {
+  padding: 2rem;
+  height: calc(100vh - 150px);
+  overflow-y: auto;
+}
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #25b561;
+  color: white;
+  text-align: center;
+  display: flex;
+  justify-content: space-around;
+  padding: 1rem;
+}
+.tab {
+  display: none;
+}
+.tab.active {
+  display: block;
+}
+</style>

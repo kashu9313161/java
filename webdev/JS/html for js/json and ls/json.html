@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>JSON</title>
+</head>
+<body>
+  <pre>
+    JSON - JavaScript Object Notation
+            In JSON key is used as the string
+            Mostly or always JSON is used as the object
+  </pre>
+
+  <p><ul>
+    <li>JSON.stringify() is used to convert JSON object to an js normal object</li>
+    <li>JSON.parse() is used to convert js normal object to JSON object</li>
+  </ul></p>
+  <script>
+    let product ={
+      name: "t-shirt",
+      price: 600 ,
+      rating :{
+        numOfReviews: 560 ,
+        stars: 4.5 ,
+      },
+    };
+    console.log(typeof product);
+    console.log(product);
+    let str = JSON.stringify(product);
+    console.log(typeof str);
+    console.log(str);
+    //{"name":"t-shirt","price":600,"rating":{"numOfReviews":560,"stars":4.5}}
+    let Newproduct = JSON.parse(str);
+    console.log(Newproduct);
+
+
+    // localStorage.setItem('Name', 'KG Coding');
+    localStorage.setItem('tag' , "SKARS")
+
+    //now if u comment it or delete it then also it will be remained in the browser
+    console.log(localStorage.getItem('Name'))
+
+    localStorage.setItem('product' , product);
+    localStorage.setItem('product' , JSON.stringify(product));
+    console.log(localStorage.getItem('product'));
+
+    let product2 = JSON.parse(localStorage.getItem('product'));
+    localStorage.removeItem('PRi');
+    // localStorage.clear();
+  </script>
+</body>
+</html>

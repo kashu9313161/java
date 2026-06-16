@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Array</title>
+</head>
+<body>
+  <li>iteration: number of times the loop runs</li>
+  <p>Array <ul>
+    <li>use [] to create a new array, [] brackets encose list of values</li>
+    <li>Araaay can be saved to a variable.</li>
+    <li>Accessing Values: use [] with index.</li>
+    <li>Syntax Rule <ul>
+      <li>Brackets start and end the array</li>
+      <li>Values seperated by commas</li>
+      <li>Can span multiple lines</li>
+    </ul></li>
+    <li>Array can hold any value, including arrays.</li>
+    <li>typeof operator on Array Returns</li>
+  </ul></p>
+  <pre>
+    For example:
+      let myArray = [1, 'any string', null, true,
+      {likes: '1 million'}];
+  </pre>
+  <p>Array Properties <ul>
+    <li>Array.is Array()- returns true if the object is an array</li>
+    <li>Common Methods: <ul>
+      <li>push/pop : Add or remove from end.</li>
+      <li>unshift/shift : Add or remove from start. shift is to remove element</li>
+      <li>splice: Add or remove from any position.</li>
+      <li>length: returns the number of elements in the array</li>
+      <li>sort: sorts the array in place.</li>
+      <li>valueof: get array itself</li>
+    </ul></li>
+    <li>Array also use reference like objects</li>
+    <li>De-structuring also works for Arrays</li>
+<!-- <script>
+  let numbers = [1, 'any string', null, true,
+  {likes: '1 million'}];
+  console.log(numbers);
+  console.log(numbers[0]);
+  console.log(numbers.length);
+  console.log(typeof numbers);
+  console.log(Array.isArray(numbers))
+</script>
+<script>
+  let num = 1;       //initialization
+  while(num <11){    // condition
+    console.log(num);
+    num++;           //updating
+  }
+  console.log("final value of num is: " + num);
+</script>
+
+<script>
+  let s = 0;
+  do{
+    console.log(s);
+    s++;
+  }while (s > 5 );
+</script> -->
+
+<script>
+  // for (let x = 1; x<=10 ; x++){
+  //   console.log(x);
+  // }
+
+  let k =[4,56,-87,9,2,6];
+  for(let i=0;i<=6; i++){  
+    console.log(k[i]);
+  }
+  // or by using 
+  for(let i=0; i< k.length; i++){
+    console.log(k[i]);
+  }
+  let square =[];
+  for(let i=0; i<k.length;i++){
+    square[i] = num[i]* num[i];//
+    square.push(num[i]*num[i]);
+  }
+  console.log(square);
+</script>
+<p>accumulate is the collection of any items</p>
+</body>
+</html>

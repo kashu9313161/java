@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    let product = {
+      company : 'mango',
+      price: 861,
+      item_name : 't-shirt',
+      //to use hiphen " - "
+      'item-name' : 't-shirt' ,
+    };
+    // to get the output
+    // if there is nothing in the obj then it the output will jus written as object 
+    console.log(product);
+    console.log(product.company);
+    console.log(product ['company']);
+    console.log(product.price);
+    console.log(product.item_name);
+    console.log(product ['item-name']);
+    product.company ='banana';
+    console.log(product.company);
+
+    // check it by output
+    let propertyName = 'item-name';
+    console.log(product.propertyName);
+    console.log(product['item-name']);
+
+    //to delete something
+    delete product.company;
+    delete product['company'];
+    console.log(product)
+  </script>
+</body>
+</html>

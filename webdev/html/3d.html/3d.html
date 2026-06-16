@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive 3D Cube</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #111;
+            perspective: 800px;
+            margin: 0;
+            overflow: hidden;
+            color: white;
+        }
+
+        .cube-container {
+            width: 100px;
+            height: 100px;
+            position: relative;
+            transform-style: preserve-3d;
+        }
+
+        .cube {
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            transform-style: preserve-3d;
+        }
+
+        .face {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            background: rgba(255, 255, 255, 0.8);
+            border: 2px solid #fff;
+            text-align: center;
+            line-height: 100px;
+            font-size: 20px;
+            font-weight: bold;
+            color: black;
+        }
+
+        .front  { transform: translateZ(50px); background: red; }
+        .back   { transform: rotateY(180deg) translateZ(50px); background: blue; }
+        .left   { transform: rotateY(-90deg) translateZ(50px); background: green; }
+        .right  { transform: rotateY(90deg) translateZ(50px); background: yellow; }
+        .top    { transform: rotateX(90deg) translateZ(50px); background: cyan; }
+        .bottom { transform: rotateX(-90deg) translateZ(50px); background: purple; }
+    </style>
+</head>
+<body>
+
+    <div class="cube-container">
+        <div class="cube">
+            <div class="face front">1</div>
+            <div class="face back">2</div>
+            <div class="face left">3</div>
+            <div class="face right">4</div>
+            <div class="face top">5</div>
+            <div class="face bottom">6</div>
+        </div>
+    </div>
+
+    <script>
+        let cube = document.querySelector(".cube");
+        let isDragging = false;
+        let lastX, lastY;
+        let rotationX = 0, rotationY = 0;
+
+        function startDrag(event) {
+            isDragging = true;
+            lastX = event.clientX || event.touches[0].clientX;
+            lastY = event.clientY || event.touches[0].clientY;
+        }
+
+        function drag(event) {
+            if (!isDragging) return;
+            let clientX = event.clientX || event.touches[0].clientX;
+            let clientY = event.clientY || event.touches[0].clientY;
+
+            let deltaX = clientX - lastX;
+            let deltaY = clientY - lastY;
+
+            rotationX += deltaY * 0.5; // Adjust sensitivity
+            rotationY += deltaX * 0.5;
+
+            cube.style.transform = `rotateX(${rotationX}deg) rotateY(${rotationY}deg)`;
+
+            lastX = clientX;
+            lastY = clientY;
+        }
+
+        function endDrag() {
+            isDragging = false;
+        }
+
+        document.addEventListener("mousedown", startDrag);
+        document.addEventListener("mousemove", drag);
+        document.addEventListener("mouseup", endDrag);
+        document.addEventListener("touchstart", startDrag);
+        document.addEventListener("touchmove", drag);
+        document.addEventListener("touchend", endDrag);
+    </script>
+
+</body>
+</html>

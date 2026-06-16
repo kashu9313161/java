@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>return Function</title>
+</head>
+<body>
+  
+  <script>
+    function generateRandomMove(){
+      let random = Math.random();
+      let randomMove = random * 3;
+      return randomMove;
+    }
+    console.log(generateRandomMove());
+    console.log(generateRandomMove());
+    console.log(generateRandomMove());
+    console.log(generateRandomMove());
+
+    function determineDriveStatus(){
+      let age = 21;
+      if(age=== undefined){
+        return 'aap avtaar ha gand marao'
+      }
+      let status;
+      if(age >= 18){
+        status = 'you can drive';
+      }else{
+        status = 'use biCycle'
+      }
+      return status;
+    }
+    console.log(age);
+    console.log(determineDriveStatus());
+  </script>
+</body>
+</html>

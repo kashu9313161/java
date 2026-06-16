@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>cricket</title>
+</head>
+<body>
+  <h1>Bat Ball Stump game</h1>
+
+  <button onclick="
+  // let userChoiceMsg ='';
+  //to let computer choose any random thing bat ball or stump
+  let randomNumber = Math.random()*3;
+  let computerChoice;
+  if(randomNumber > 0 && randomNumber <= 1){
+    computerChoice = 'bat';
+    // console.log('computer choose bat');
+  } else if (randomNumber > 1 && randomNumber <=2)
+  {
+    computerChoice = 'ball';
+    // console.log('computer choose ball');
+  } else{
+    computerChoice = 'stump';
+    // console.log('computer choose stump');
+  }
+  console.log('computer choose', computerChoice);
+  //or use
+  // console.log('comnputer choose ' + computerChoice);
+  let result;
+  if(computerChoice === 'bat'){
+    result ='it is a tie';
+  }else if(computerChoice ==='ball'){
+    result ='you win';
+  }else{
+    result ='you lose';
+  }
+  alert('you choice bat ' + 'computer choose '+ computerChoice + ' result is ' + result);
+  
+  
+  ">Bat</button>
+
+
+  <button onclick="
+  // let userchoiceMsg ='';
+  //to let computer choice any random thing
+  randomNumber = Math.random() *3;
+  
+  if(randomNumber > 0 && randomNumber <= 1){
+    computerChoice = 'bat'
+  }else if(randomNumber > 1 && randomNumber <= 2){
+    computerChoice = 'ball'
+  }else{
+    computerChoice = 'stump'
+  }
+  console.log('computer choose', computerChoice);
+
+  if(computerChoice === 'bat'){
+    result = 'you loose'
+  }else if(computerChoice === 'ball'){
+    result = 'it is a tie'
+  }else{
+    result = 'you win'
+  }
+
+  alert('you choose ball ' + 'computer choose '+ computerChoice + ' result is ' + result);
+  
+  ">Ball</button>
+
+  <button  onclick="
+  // let userchoiceMsg ='';
+  //to let computer choice any random thing
+  randomNumber = Math.random() *3;
+  if(randomNumber > 0 && randomNumber <= 1){
+    computerChoice = 'bat'
+  }else if(randomNumber > 1 && randomNumber <= 2){
+    computerChoice = 'ball'
+  }else{
+    computerChoice = 'stump'
+  }
+  console.log('computer choose', computerChoice);
+
+  if(computerChoice === 'bat'){
+    result2 = 'you win'
+  }else if(computerChoice === 'ball'){
+    result = 'you loose'
+  }else{
+    result = 'it is a tie'
+  }
+
+  alert('you choose ball ' + 'computer choose '+ computerChoice + ' result is ' + result);
+  
+  ">Stump</button>
+ 
+</body>
+</html>
